@@ -32,6 +32,10 @@ on:
         description: 'Jsonifier candidate branch, used when candidate_sha is empty'
         required: false
         default: 'bench-candidate-node-new'
+      runs:
+        description: 'compare.js runs per side'
+        required: false
+        default: '30'
   push:
     branches:
       - benchmarks
@@ -45,7 +49,7 @@ env:
   RUN_PROFILE: 'true'
   SWEEP_PODS: '0 128 256 512 2048'
   SWEEP_BLOCKS: '1 2 4'
-  RUNS: '30'
+  RUNS: ${{ inputs.runs || '30' }}
 
 jobs:
   Plan:

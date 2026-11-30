@@ -11,4 +11,5 @@ gh_retry gh workflow run "$WORKFLOW_FILE" \
   -f attempt="$2" \
   -f parent_run_id="$3" \
   -f base_sha="$4" \
-  -f candidate_sha="$5" \n  -f runs="${RUNS:-30}"
+  -f candidate_sha="$5" \
+  -f runs="${RUNS:-30}"

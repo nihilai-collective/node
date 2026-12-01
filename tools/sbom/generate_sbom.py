@@ -531,12 +531,11 @@ DEP_CATALOG = [
       root / 'deps/ada/ada.h', 'ADA_VERSION'),
   },
   {
-    'name': 'simdjson',
+    'name': 'jsonifier',
     'description': 'SIMD-accelerated JSON parser',
-    'purl_base': 'pkg:github/simdjson/simdjson',
-    'shared_flag': 'node_shared_simdjson',
+    'purl_base': 'pkg:github/RealTimeChris/Jsonifier',
     'version_fn': lambda root: version_from_string_macro(
-      root / 'deps/simdjson/simdjson.h', 'SIMDJSON_VERSION'),
+      root / 'src/jsonifier_version.h', 'JSONIFIER_VERSION'),
   },
   {
     'name': 'sqlite',
